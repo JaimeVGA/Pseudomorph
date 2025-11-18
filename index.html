@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudomorph - Juego Educativo de Programación</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Panel Izquierdo: Juego -->
+        <div class="game-panel">
+            <h1>
+                <div class="logo-container">
+                    <img src="logo.svg" alt="Pseudomorph Logo" id="logo" onerror="this.style.display='none'">
+                </div>
+                <span>PSEUDO</span><span style="color: var(--red-primary);">MO</span><span style="color: var(--green-primary);">RPH</span>
+            </h1>
+            <p class="subtitle">Aprende a programar pintando patrones</p>
+            
+            <div class="board-section">
+                <h2>🎯 Patrón Objetivo</h2>
+                <div id="target-board" class="board"></div>
+            </div>
+            
+            <div class="board-section">
+                <h2>🎨 Tu Tablero</h2>
+                <div id="work-board" class="board"></div>
+            </div>
+            
+            <div class="level-info">
+                <p><strong>Nivel 1:</strong> Pinta la celda central de rojo</p>
+            </div>
+        </div>
+        
+        <!-- Panel Derecho: Editor de Código -->
+        <div class="code-panel">
+            <h2>💻 Editor de Código</h2>
+            
+            <div class="editor-container">
+                <textarea id="code-editor" placeholder="Escribe tu código aquí...
+Ejemplo:
+tablero(3);
+miColor = ROJO;
+PintarCelda(1, 1, miColor);"></textarea>
+            </div>
+            
+            <div class="button-container">
+                <button id="run-button" class="btn btn-primary">▶️ Ejecutar</button>
+                <button id="check-button" class="btn btn-success">✓ Comprobar</button>
+                <button id="reset-button" class="btn btn-secondary">🔄 Reiniciar</button>
+            </div>
+            
+            <div id="message-area" class="message-area"></div>
+            
+            <div class="help-section">
+                <h3>📖 Ayuda Rápida</h3>
+                <div class="help-content">
+                    <p><strong>Configuración:</strong></p>
+                    <code>tablero(tamaño);</code>
+                    
+                    <p><strong>Colores disponibles:</strong></p>
+                    <code>ROJO, AZUL, VERDE, NEGRO, BLANCO</code>
+                    
+                    <p><strong>Funciones de pintado:</strong></p>
+                    <code>PintarTablero(color);</code><br>
+                    <code>PintarFila(fila, color);</code><br>
+                    <code>PintarColumna(columna, color);</code><br>
+                    <code>PintarCelda(fila, columna, color);</code>
+                    
+                    <p><strong>Variables:</strong></p>
+                    <code>miColor = ROJO;</code>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<svg width="400" height="400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .pixel { width: 10px; height: 10px; }
+      .cyan { fill: #00d4ff; }
+      .red { fill: #ff3366; }
+      .green { fill: #00ff88; }
+      .dark { fill: #1a1a1a; }
+    </style>
+  </defs>
+  
+  <!-- Fondo oscuro -->
+  <rect width="400" height="400" fill="#0a0a0a"/>
+  
+  <!-- Grid de píxeles simulando el logo -->
+  <g transform="translate(50, 50)">
+    <!-- Letra P en cyan -->
+    <rect x="0" y="40" width="10" height="100" class="cyan"/>
+    <rect x="10" y="40" width="40" height="10" class="cyan"/>
+    <rect x="50" y="50" width="10" height="30" class="cyan"/>
+    <rect x="10" y="80" width="40" height="10" class="cyan"/>
+    
+    <!-- Letra M en rojo -->
+    <rect x="100" y="40" width="10" height="100" class="red"/>
+    <rect x="110" y="50" width="10" height="10" class="red"/>
+    <rect x="120" y="60" width="10" height="10" class="red"/>
+    <rect x="130" y="50" width="10" height="10" class="red"/>
+    <rect x="140" y="40" width="10" height="100" class="red"/>
+    
+    <!-- Píxeles decorativos en verde -->
+    <circle cx="200" cy="80" r="5" class="green"/>
+    <circle cx="220" cy="100" r="5" class="green"/>
+    <circle cx="210" cy="120" r="5" class="green"/>
+  </g>
+  
+  <!-- Efecto de brillo -->
+  <defs>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <g filter="url(#glow)">
+    <text x="200" y="350" font-family="Arial, sans-serif" font-size="48" font-weight="bold" text-anchor="middle">
+      <tspan fill="#00d4ff">PSEUDO</tspan>
+      <tspan fill="#ff3366">MO</tspan>
+      <tspan fill="#00ff88">RPH</tspan>
+    </text>
+  </g>
+</svg>
